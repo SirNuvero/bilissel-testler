@@ -182,11 +182,7 @@ var main_stroop = jsPsych.randomization.sampleWithReplacement(items_stroop, 500)
 // 3a.1
 var instructions_stroop_1 = {
 	type: jsPsychHtmlButtonResponse,
-	stimulus: `<p style='font-size: 15pt; text-align: left;'>See what color the top word is. Select that color from the two options below. DON'T<br>
-				pay attention to what the top word says or the color of the two options below. It's<br>
-				important to match the color of the top word with the meaning of the word below.<br>
-				We will begin with a practice round. You will have 30 seconds to earn as many points<br>
-				as possible.</p>
+	stimulus: `<p style='font-size: 15pt; text-align: left;'>Üstteki kelimenin hangi renkte olduğuna dikkat edin. Aşağıdaki iki seçenekten, üstteki kelimenin rengiyle eşleşen kelimeyi seçin. Üstteki kelimenin ne yazdığını veya aşağıdaki seçeneklerin hangi renkte olduğunu dikkate ALMAYIN. Üstteki kelimenin rengini, aşağıdaki seçeneklerden birinin anlamıyla eşleştirmeniz gerekiyor. Önce bir alıştırma turu yapacağız. Mümkün olduğunca fazla puan kazanmak için 30 saniyeniz olacak.</p>
 				<div style='height: 100px;'></div>
 				<p style='font-size: 9pt;'>WORD IS IN BLUE COLOR</p>
 				<span style='font-size: 54pt; font-weight: 1000; color: #0000FF;'>RED</span><p><br></p>
@@ -243,11 +239,7 @@ var threetwoone = {
 // 3d.1
 var instructions_stroop_2 = {
 	type: jsPsychHtmlButtonResponse,
-	stimulus: `<p style='font-size: 15pt; text-align: left;'>That's it for practice. Please review the instructions one last time. See what color the top<br>
-				word is. Select that color from the two options below. DON'T pay attention to what<br>
-				the top word says or the color of the two options below. It's important to match the<br>
-				color of the top word with the meaning of the word below. You will have 90 seconds<br>
-				to earn as many points as possible.</p>
+	stimulus: `<p style='font-size: 15pt; text-align: left;'>Alıştırma tamamlandı. Lütfen yönergeleri son bir kez gözden geçirin. Üstteki kelimenin hangi renkte olduğuna dikkat edin. Aşağıdaki iki seçenekten, üstteki kelimenin rengiyle eşleşen kelimeyi seçin. Üstteki kelimenin ne yazdığını veya aşağıdaki seçeneklerin hangi renkte olduğunu dikkate ALMAYIN. Üstteki kelimenin rengini, aşağıdaki seçeneklerden birinin anlamıyla eşleştirmeniz gerekiyor. Mümkün olduğunca fazla puan kazanmak için 90 saniyeniz olacak.</p>`
 				<div style='height: 100px;'></div>
 				<p style='font-size: 9pt;'>WORD IS IN BLUE COLOR</p>
 				<span style='font-size: 54pt; font-weight: 1000; color: #0000FF;'>RED</span><p><br></p>
@@ -534,12 +526,7 @@ var main_flanker = jsPsych.randomization.sampleWithReplacement(items_flanker, 50
 // 3a.1
 var instructions_flanker_1 = {
 	type: jsPsychHtmlButtonResponse,
-	stimulus: `<p style='font-size: 15pt; text-align: left;'>See what direction the outside arrows are pointing. From the two options below<br>
-				select the one that has the middle arrow pointing in that direction. DON'T pay<br>
-				attention to the direction of the top middle arrow or the outside arrow direction of<br>
-				the two options below. It's important to match the top outside arrow direction with<br>
-				the middle arrow direction of the options below. We will begin with a practice round.<br>
-				You will have 30 seconds to earn as many points as possible.</p>
+	stimulus: `<p style='font-size: 15pt; text-align: left;'>Üstteki ok dizisinin dışındaki okların hangi yönü gösterdiğine dikkat edin. Aşağıdaki iki seçenekten, ortadaki oku aynı yönü gösteren seçeneği belirleyin. Üstteki dizinin ortasındaki okun yönünü veya aşağıdaki iki seçeneğin dış oklarının yönünü dikkate ALMAYIN. Önemli olan, üstteki dizinin dış oklarının yönünü aşağıdaki seçeneklerin ortasındaki okun yönüyle eşleştirmektir. Önce bir alıştırma turu yapacağız. Mümkün olduğunca fazla puan kazanmak için 30 saniyeniz olacak.</p>`
 				<div style='height: 75px;'></div>
 				<span style='font-size: 9pt;'>OUTSIDE ARROWS ARE POINTING LEFT</span><br>
 				<img src='` + mr_fl + `' width='290'><p><br></p>
@@ -584,12 +571,7 @@ var intro_flanker = {
 // 3d.1
 var instructions_flanker_2 = {
 	type: jsPsychHtmlButtonResponse,
-	stimulus: `<p style='font-size: 15pt; text-align: left;'>That's it for practice. Please review the instructions one last time. See what direction the<br>
-				outside arrows are pointing. From the two options below select the one that has the<br>
-				middle arrow pointing in that direction. DON'T pay attention to the direction of the<br>
-				top middle arrow or the outside arrow direction of the two options below. It's<br>
-				important to match the top outside arrow direction with the middle arrow direction of<br>
-				the options below. You will have 90 seconds to earn as many points as possible.</p>
+	stimulus: `<p style='font-size: 15pt; text-align: left;'>Alıştırma tamamlandı. Lütfen yönergeleri son bir kez gözden geçirin. Üstteki ok dizisinin dışındaki okların hangi yönü gösterdiğine dikkat edin. Aşağıdaki iki seçenekten, ortadaki oku aynı yönü gösteren seçeneği belirleyin. Üstteki dizinin ortasındaki okun yönünü veya aşağıdaki iki seçeneğin dış oklarının yönünü dikkate ALMAYIN. Önemli olan, üstteki dizinin dış oklarının yönünü aşağıdaki seçeneklerin ortasındaki okun yönüyle eşleştirmektir. Mümkün olduğunca fazla puan kazanmak için 90 saniyeniz olacak.</p>`
 				<div style='height: 75px;'></div>
 				<span style='font-size: 9pt;'>OUTSIDE ARROWS ARE POINTING LEFT</span><br>
 				<img src='` + mr_fl + `' width='290'><p><br></p>
@@ -1152,5 +1134,4 @@ var preload = {
 	images: [al, ar, ml_fr, mr_fl, rarr, larr]
 }
 
-timeline.push(preload, get_participant_id, get_location, welcome, enter_fullscreen, stroop_task, flanker_task, simon_task, conclusion, exit_fullscreen);
-jsPsych.run(timeline);
+timeline.push(preload, get_participant_id, get_location, welcome, enter_fullscreen, stroop_task, flanker_task, conclusion, exit_fullscreen);
